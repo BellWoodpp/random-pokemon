@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160">
+  <defs>
+    <linearGradient id="ash-bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1d4ed8"/>
+      <stop offset="100%" stop-color="#38bdf8"/>
+    </linearGradient>
+  </defs>
+  <rect width="160" height="160" rx="18" fill="url(#ash-bg)"/>
+  <g transform="translate(40 24)">
+    <path d="M40 28c15 0 28 12 28 28v12H12V56c0-16 13-28 28-28z" fill="#fde68a"/>
+    <path d="M40 0c16 0 28 10 32 22l6 18H2l6-18C12 10 24 0 40 0z" fill="#fff"/>
+    <path d="M6 40h68l4 26H2z" fill="#facc15"/>
+    <path d="M20 90c-4.4 0-8-3.6-8-8v-6h56v6c0 4.4-3.6 8-8 8H20z" fill="#0f172a"/>
+    <circle cx="40" cy="65" r="16" fill="#ef4444"/>
+    <circle cx="40" cy="65" r="8" fill="#fff"/>
+    <path d="M14 30h52l-2-8H16z" fill="#ef4444"/>
+    <ellipse cx="27" cy="56" rx="6" ry="7" fill="#0f172a"/>
+    <ellipse cx="53" cy="56" rx="6" ry="7" fill="#0f172a"/>
+    <path d="M34 74h12a4 4 0 0 1-12 0z" fill="#0f172a"/>
+  </g>
+</svg>

@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160">
+  <defs>
+    <linearGradient id="misty-bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f97316"/>
+      <stop offset="100%" stop-color="#38bdf8"/>
+    </linearGradient>
+  </defs>
+  <rect width="160" height="160" rx="18" fill="url(#misty-bg)"/>
+  <g transform="translate(42 24)">
+    <path d="M38 58c14 0 26 12 26 26v10H12V84c0-14 12-26 26-26z" fill="#fcd34d"/>
+    <path d="M38 0c20 0 32 14 32 30 0 8-2 12-4 16H10c-2-4-4-8-4-16C6 14 18 0 38 0z" fill="#fff"/>
+    <path d="M38 0c12 6 18 18 18 26 0 5-1 10-3 14H23c-2-4-3-9-3-14 0-8 6-20 18-26z" fill="#fb923c"/>
+    <path d="M6 70h64v8H6z" fill="#2563eb"/>
+    <path d="M24 96c-4.4 0-8-3.6-8-8v-4h44v4c0 4.4-3.6 8-8 8H24z" fill="#0f172a"/>
+    <ellipse cx="26" cy="46" rx="6" ry="7" fill="#0f172a"/>
+    <ellipse cx="50" cy="46" rx="6" ry="7" fill="#0f172a"/>
+    <path d="M30 62h16c0 3.3-3.6 6-8 6s-8-2.7-8-6z" fill="#0f172a"/>
+    <path d="M10 32l10-4 6 10-6 2z" fill="#fb923c"/>
+    <path d="M66 32l-10-4-6 10 6 2z" fill="#fb923c"/>
+  </g>
+</svg>

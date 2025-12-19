@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160">
+  <defs>
+    <linearGradient id="serena-bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ec4899"/>
+      <stop offset="100%" stop-color="#f97316"/>
+    </linearGradient>
+  </defs>
+  <rect width="160" height="160" rx="18" fill="url(#serena-bg)"/>
+  <g transform="translate(42 20)">
+    <path d="M38 62c16 0 28 12 28 28v10H10V90c0-16 12-28 28-28z" fill="#fde68a"/>
+    <path d="M38 0c18 0 32 14 32 30 0 6-2 10-4 14H10c-2-4-4-8-4-14C6 14 20 0 38 0z" fill="#fff"/>
+    <path d="M10 44h56l6 18H4z" fill="#f472b6"/>
+    <path d="M14 24c0-12 11-22 24-24h0c13 2 24 12 24 24v12H14V24z" fill="#fbcfe8"/>
+    <path d="M8 78h60v8H8z" fill="#1f2937"/>
+    <path d="M24 98c-4.4 0-8-3.6-8-8v-4h40v4c0 4.4-3.6 8-8 8H24z" fill="#0f172a"/>
+    <ellipse cx="26" cy="46" rx="6" ry="7" fill="#0f172a"/>
+    <ellipse cx="50" cy="46" rx="6" ry="7" fill="#0f172a"/>
+    <path d="M30 62h16c0 3.3-3.6 6-8 6s-8-2.7-8-6z" fill="#0f172a"/>
+    <path d="M20 14c-6 6-10 12-12 20l8 4c2-6 4-10 8-14l-4-10z" fill="#f472b6"/>
+    <path d="M56 14c6 6 10 12 12 20l-8 4c-2-6-4-10-8-14l4-10z" fill="#f472b6"/>
+    <rect x="20" y="74" width="32" height="10" rx="5" fill="#ec4899"/>
+  </g>
+</svg>
